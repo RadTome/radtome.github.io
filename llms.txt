@@ -1,0 +1,37 @@
+# RadTome GitHub Pages Portal
+
+> Official GitHub Pages organization portal for RadTome (https://radtome.github.io/), showcasing shipped production systems, the 5-cabinet zero-asset Web Audio arcade, and the 11-article Architectural Codex.
+
+Canonical organization forge: https://radtome.com/
+Full canonical llms.txt: https://radtome.com/llms.txt
+Founder & Lead Systems Architect: Rad Tome (contact@radtome.com)
+
+## Shipped Production Systems
+
+- [LockLint v1.0.3](https://github.com/marketplace/actions/locklint-postgres-migration-safety): Open-source MIT lock-aware static analyzer and safe SQL rewriter for Postgres 9-18 migrations (34 rules MS001-MS034, zero-dependency Node 24 GitHub Marketplace Action with SARIF & sticky PR comments, npm CLI, Editor LSP). Playground: https://radtome.github.io/LockLint/analyzer | Repo: https://github.com/RadTome/LockLint
+- [QuickSnipe v1.4.0](https://chromewebstore.google.com/detail/quicksnipe-ai-listing-res/aignalgmmlmnmofabamcdngdopabgkaa): Chrome Manifest V3 multimodal Vision Snipe & AI Listing Studio with real-time mobile QR photo sync for Etsy, eBay, Amazon, Walmart, and Grailed sellers. Support: https://github.com/RadTome/QuickSnipe-support
+- [OrgSets.com v1.0.0](https://orgsets.com): Hierarchical multi-tenant SaaS platform with node governance, compliance vaults, and Stripe Connect ledger auditing. Powered by Java 25, Spring Boot 4.1 GraalVM Native, React 19, and MongoDB.
+- [MCP Codex v2026.1](https://mcp-codex.com): Curated Model Context Protocol (MCP) server directory and integration blueprints. Support: https://github.com/RadTome/mcp-codex-support
+- [PrettyPrint v1.0.0](https://prettyprint.radtome.com): Zero-telemetry, 100% client-side JSON and recursive XML developer formatter.
+
+## Browser Arcade (https://radtome.com/game)
+
+- Deadhead Ants: Multi-agent pheromone stigmergy simulation with 2-layer nest excavation and 6 procedural Grateful Dead Web Audio jams.
+- Catapult Chaos 3D: Pinhole-perspective 3D projectile physics on HTML5 Canvas with synthesized sound effects and music.
+- Neon Survivor: Twin-stick bullet-heaven arena survival with XP upgrade drafts and CRUSHER mini-bosses.
+- Doom Runner: 2.5D DDA raycaster, procedural 64x64 textures, z-buffered billboard sprites, and drop-D heavy metal Web Audio engine.
+- Beat Block: AudioContext-clock rhythm-synced falling blocks with 6-stem dynamic synthwave soundtrack.
+
+## Architectural Codex (https://radtome.com/articles)
+
+- [Zero-Downtime Postgres Migrations: Catching ACCESS EXCLUSIVE Locks with LockLint](https://radtome.com/articles/postgres-migration-lock-safety-locklint)
+- [High-Throughput Microservices: Java 25 & Spring Boot 4 GraalVM Native Images](https://radtome.com/articles/graalvm-spring-boot-4-native)
+- [Architecting Modern Chrome Extensions in Manifest V3: SidePanels & Multi-LLM Routing](https://radtome.com/articles/chrome-extension-manifest-v3-guide)
+- [Model Context Protocol (MCP) in Production: Bridging Autonomous Agents to Enterprise APIs](https://radtome.com/articles/model-context-protocol-enterprise-guide)
+- [Multi-Tenant SaaS Architecture: Designing Hierarchical Node Trees in MongoDB & Redis](https://radtome.com/articles/multi-tenant-saas-hierarchical-nodes)
+- [Building Automated Fee-Splitting & Compliance Ledgers with Stripe Connect](https://radtome.com/articles/stripe-connect-automated-ledger-splitting)
+- [Local-First Engineering: Why In-Browser JSON and Recursive XML Formatting Matters](https://radtome.com/articles/local-first-data-processing-prettyprint)
+- [Building Ultra-Fast Edge Web Apps with React 19, Vite, and Cloudflare Pages](https://radtome.com/articles/react-19-cloudflare-edge-performance)
+- [Securing Browser Extensions: Content Security Policy & Isolation in Manifest V3](https://radtome.com/articles/securing-manifest-v3-browser-extensions)
+- [Modernizing CI/CD: Automated Cloudflare Deployment Pipelines with GitHub Actions v7](https://radtome.com/articles/modern-cicd-github-actions-cloudflare)
+- [Zero-Telemetry Developer Utilities: The Architecture of Pure Client-Side Web Tools](https://radtome.com/articles/privacy-preserving-developer-tools)

@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="mcTitle mcDesc">
+  <title id="mcTitle">MCP Codex server directory schematic</title>
+  <desc id="mcDesc">Diagram of the MCP Codex hub connected to PostgreSQL, Stripe, Sentry, Cloudflare, MySQL and GitHub MCP servers, with an integration tutorial panel and a directory listing table.</desc>
+
+  <defs>
+    <linearGradient id="mcHorizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.14"/>
+    </linearGradient>
+    <pattern id="mcGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00e5ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="mcGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="#050506"/>
+  <rect width="1280" height="720" fill="url(#mcGrid)"/>
+  <rect x="0" y="500" width="1280" height="220" fill="url(#mcHorizon)"/>
+  <line x1="0" y1="500" x2="1280" y2="500" stroke="#00e5ff" stroke-opacity="0.25"/>
+
+  <!-- chrome -->
+  <rect x="32" y="24" width="1216" height="40" fill="#0b0b0d" stroke="#2a2a2e"/>
+  <circle cx="54" cy="44" r="5" fill="#ff0050"/>
+  <circle cx="72" cy="44" r="5" fill="#ffb020"/>
+  <circle cx="90" cy="44" r="5" fill="#00ff41"/>
+  <text x="112" y="49" font-family="monospace" font-size="14" letter-spacing="3" fill="#9a9aa0">MCP CODEX :: MODEL CONTEXT PROTOCOL DIRECTORY</text>
+  <text x="1216" y="49" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#00e5ff">EDGE_RUNTIME</text>
+
+  <!-- ================= TUTORIAL PANEL ================= -->
+  <g font-family="monospace">
+    <text x="32" y="94" font-size="13" letter-spacing="2" fill="#ffb020">[01] INTEGRATION TUTORIAL</text>
+    <rect x="32" y="104" width="300" height="420" fill="#08080a" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <rect x="48" y="120" width="268" height="24" fill="#0c0c0e" stroke="#2a2a2e"/>
+    <text x="58" y="137" font-size="10" fill="#9a9aa0" letter-spacing="1">~/agent-config $</text>
+
+    <g font-size="12">
+      <text x="48" y="180" fill="#00ff41">01</text><text x="76" y="180" fill="#e6e6ea">Install the server</text>
+      <text x="76" y="200" font-size="10" fill="#8a8a90">$ npm i -g @mcp/server</text>
+
+      <text x="48" y="240" fill="#00ff41">02</text><text x="76" y="240" fill="#e6e6ea">Configure transport</text>
+      <text x="76" y="260" font-size="10" fill="#8a8a90">"command": "npx",</text>
+      <text x="76" y="276" font-size="10" fill="#8a8a90">"args": ["-y", "mcp"]</text>
+
+      <text x="48" y="316" fill="#00ff41">03</text><text x="76" y="316" fill="#e6e6ea">Connect your agent</text>
+      <text x="76" y="336" font-size="10" fill="#8a8a90">codex mcp add &lt;name&gt;</text>
+
+      <text x="48" y="376" fill="#00ff41">04</text><text x="76" y="376" fill="#e6e6ea">Query tools live</text>
+      <text x="76" y="396" font-size="10" fill="#8a8a90">$ mcp tools list</text>
+    </g>
+
+    <rect x="48" y="424" width="268" height="1" fill="#2a2a2e"/>
+    <text x="48" y="452" font-size="10" fill="#8a8a90">SUPPORTED CLIENTS</text>
+    <g font-size="9">
+      <rect x="48" y="462" width="78" height="20" fill="#0c0c0e" stroke="#00e5ff" stroke-opacity="0.4"/>
+      <text x="87" y="476" text-anchor="middle" fill="#00e5ff">OPENAI CODEX</text>
+      <rect x="132" y="462" width="60" height="20" fill="#0c0c0e" stroke="#00e5ff" stroke-opacity="0.4"/>
+      <text x="162" y="476" text-anchor="middle" fill="#00e5ff">CLAUDE</text>
+      <rect x="198" y="462" width="60" height="20" fill="#0c0c0e" stroke="#00e5ff" stroke-opacity="0.4"/>
+      <text x="228" y="476" text-anchor="middle" fill="#00e5ff">AGENTS</text>
+    </g>
+    <text x="48" y="510" font-size="10" fill="#5a5a60">docs :: mcp-codex.com/guides</text>
+  </g>
+
+  <!-- ================= NETWORK ================= -->
+  <g font-family="monospace">
+    <text x="352" y="94" font-size="13" letter-spacing="2" fill="#ffb020">[02] SERVER GRAPH</text>
+    <rect x="352" y="104" width="896" height="420" fill="#08080a" stroke="#00e5ff" stroke-opacity="0.4"/>
+
+    <!-- connections -->
+    <g stroke="#00e5ff" stroke-opacity="0.55" fill="none" stroke-dasharray="5 5">
+      <path d="M 700 314 H 590 V 169 H 420"/>
+      <path d="M 900 314 H 1010 V 169 H 1010"/>
+      <path d="M 700 314 H 570"/>
+      <path d="M 900 314 H 1030"/>
+      <path d="M 700 314 H 590 V 459 H 420"/>
+      <path d="M 900 314 H 1010 V 459 H 1010"/>
+    </g>
+    <!-- packet dots -->
+    <g fill="#00ff41">
+      <circle cx="560" cy="169" r="3"/>
+      <circle cx="960" cy="240" r="3"/>
+      <circle cx="640" cy="314" r="3"/>
+      <circle cx="970" cy="314" r="3"/>
+      <circle cx="560" cy="459" r="3"/>
+      <circle cx="960" cy="388" r="3"/>
+    </g>
+
+    <!-- hub -->
+    <g filter="url(#mcGlow)">
+      <polygon points="760,264 840,264 860,314 840,364 760,364 740,314" fill="#0d1416" stroke="#ffb020" stroke-width="2"/>
+    </g>
+    <text x="800" y="306" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffb020" letter-spacing="2">MCP</text>
+    <text x="800" y="328" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffb020" letter-spacing="2">CODEX</text>
+    <text x="800" y="346" text-anchor="middle" font-size="9" fill="#8a8a90">mcp-codex.com</text>
+
+    <!-- server nodes -->
+    <!-- PostgreSQL -->
+    <g>
+      <rect x="250" y="140" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <g stroke="#00e5ff" fill="none" stroke-width="1.6">
+        <ellipse cx="272" cy="158" rx="10" ry="4"/>
+        <path d="M 262 158 V 178 A 10 4 0 0 0 282 178 V 158"/>
+        <path d="M 262 168 A 10 4 0 0 0 282 168"/>
+      </g>
+      <text x="294" y="164" font-size="12" fill="#e6e6ea">PostgreSQL</text>
+      <text x="294" y="182" font-size="9" fill="#8a8a90">MCP SERVER :: DB</text>
+      <circle cx="406" cy="152" r="3" fill="#00ff41"/>
+    </g>
+
+    <!-- Cloudflare -->
+    <g>
+      <rect x="1010" y="140" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <path d="M 1026 176 h 22 a 5 5 0 0 0 0 -10 a 8 8 0 0 0 -15 -3 a 6 6 0 0 0 -7 13 z" fill="#ffb020"/>
+      <text x="1058" y="164" font-size="12" fill="#e6e6ea">Cloudflare</text>
+      <text x="1058" y="182" font-size="9" fill="#8a8a90">MCP SERVER :: EDGE</text>
+      <circle cx="1166" cy="152" r="3" fill="#00ff41"/>
+    </g>
+
+    <!-- Stripe -->
+    <g>
+      <rect x="230" y="285" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <rect x="246" y="302" width="24" height="16" rx="2" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+      <line x1="246" y1="307" x2="270" y2="307" stroke="#00e5ff" stroke-width="1.6"/>
+      <text x="282" y="309" font-size="12" fill="#e6e6ea">Stripe</text>
+      <text x="282" y="327" font-size="9" fill="#8a8a90">MCP SERVER :: PAY</text>
+      <circle cx="386" cy="297" r="3" fill="#00ff41"/>
+    </g>
+
+    <!-- Sentry -->
+    <g>
+      <rect x="1030" y="285" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <path d="M 1052 325 l 10 -18 l 10 18 z" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+      <circle cx="1062" cy="318" r="2" fill="#00e5ff"/>
+      <text x="1082" y="309" font-size="12" fill="#e6e6ea">Sentry</text>
+      <text x="1082" y="327" font-size="9" fill="#8a8a90">MCP SERVER :: OBS</text>
+      <circle cx="1186" cy="297" r="3" fill="#ffb020"/>
+    </g>
+
+    <!-- MySQL -->
+    <g>
+      <rect x="250" y="430" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <g stroke="#00e5ff" fill="none" stroke-width="1.6">
+        <ellipse cx="272" cy="448" rx="10" ry="4"/>
+        <path d="M 262 448 V 468 A 10 4 0 0 0 282 468 V 448"/>
+        <path d="M 262 458 A 10 4 0 0 0 282 458"/>
+      </g>
+      <text x="294" y="454" font-size="12" fill="#e6e6ea">MySQL</text>
+      <text x="294" y="472" font-size="9" fill="#8a8a90">MCP SERVER :: DB</text>
+      <circle cx="406" cy="442" r="3" fill="#00ff41"/>
+    </g>
+
+    <!-- GitHub -->
+    <g>
+      <rect x="1010" y="430" width="170" height="58" fill="#0a0e10" stroke="#00e5ff" stroke-opacity="0.7"/>
+      <circle cx="1032" cy="458" r="9" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+      <path d="M 1026 464 q 6 6 12 0" fill="none" stroke="#00e5ff" stroke-width="1.6"/>
+      <text x="1054" y="454" font-size="12" fill="#e6e6ea">GitHub</text>
+      <text x="1054" y="472" font-size="9" fill="#8a8a90">MCP SERVER :: DEV</text>
+      <circle cx="1166" cy="442" r="3" fill="#00ff41"/>
+    </g>
+
+    <text x="368" y="514" font-size="10" fill="#5a5a60">TRANSPORTS :: stdio / http / sse</text>
+    <text x="1232" y="514" text-anchor="end" font-size="10" fill="#00e5ff">● 6 SERVERS LINKED</text>
+  </g>
+
+  <!-- ================= DIRECTORY TABLE ================= -->
+  <g font-family="monospace">
+    <rect x="32" y="548" width="1216" height="144" fill="#08080a" stroke="#2a2a2e"/>
+    <rect x="32" y="548" width="1216" height="28" fill="#0c0c0e" stroke="#2a2a2e"/>
+    <g font-size="10" fill="#8a8a90" letter-spacing="1">
+      <text x="48" y="567">SERVER</text>
+      <text x="330" y="567">CATEGORY</text>
+      <text x="560" y="567">TRANSPORT</text>
+      <text x="760" y="567">AUTH</text>
+      <text x="960" y="567">STATUS</text>
+    </g>
+
+    <g font-size="11">
+      <text x="48" y="600" fill="#ffb020">postgres-mcp</text>
+      <text x="330" y="600" fill="#9a9aa0">Database</text>
+      <text x="560" y="600" fill="#00e5ff">stdio</text>
+      <text x="760" y="600" fill="#9a9aa0">API key</text>
+      <text x="960" y="600" fill="#00ff41">✓ ACTIVE</text>
+
+      <text x="48" y="622" fill="#ffb020">stripe-mcp</text>
+      <text x="330" y="622" fill="#9a9aa0">Payments</text>
+      <text x="560" y="622" fill="#00e5ff">http</text>
+      <text x="760" y="622" fill="#9a9aa0">OAuth</text>
+      <text x="960" y="622" fill="#00ff41">✓ ACTIVE</text>
+
+      <text x="48" y="644" fill="#ffb020">sentry-mcp</text>
+      <text x="330" y="644" fill="#9a9aa0">Observability</text>
+      <text x="560" y="644" fill="#00e5ff">sse</text>
+      <text x="760" y="644" fill="#9a9aa0">Token</text>
+      <text x="960" y="644" fill="#00ff41">✓ ACTIVE</text>
+
+      <text x="48" y="666" fill="#ffb020">cloudflare-mcp</text>
+      <text x="330" y="666" fill="#9a9aa0">Edge</text>
+      <text x="560" y="666" fill="#00e5ff">http</text>
+      <text x="760" y="666" fill="#9a9aa0">API key</text>
+      <text x="960" y="666" fill="#00ff41">✓ ACTIVE</text>
+    </g>
+
+    <text x="1216" y="666" text-anchor="end" font-size="10" fill="#5a5a60">INDEX UPDATED :: 2026.12</text>
+    <text x="1216" y="644" text-anchor="end" font-size="10" fill="#5a5a60">6 / 6 SERVERS VERIFIED</text>
+  </g>
+
+  <text x="32" y="712" font-family="monospace" font-size="11" fill="#5a5a60" letter-spacing="2">MCP-CODEX.COM // RADTOME SOFTWARE FACTORY</text>
+  <text x="1248" y="712" text-anchor="end" font-family="monospace" font-size="11" fill="#5a5a60" letter-spacing="2">CLOUDFLARE EDGE RUNTIME</text>
+</svg>

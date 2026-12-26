@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RadTome // Shipped Systems, Developer Tools & Enterprise Architecture</title>
+  <title>RadTome // Shipped Systems, Developer Tools &amp; Engineering Codex</title>
 
   <!-- SEO Meta Tags -->
   <meta name="description"
-    content="RadTome is a software project organization and forge building high-utility developer tooling, GraalVM AOT microservices, Manifest V3 extensions, and Model Context Protocol infrastructure." />
+    content="RadTome builds open-source Postgres migration safety tools, GraalVM native microservices, Manifest V3 Chrome extensions, MCP infrastructure, and zero-asset browser games." />
   <meta name="keywords"
-    content="RadTome, OrgSets, QuickSnipe, MCP Codex, PrettyPrint, GraalVM Native, Spring Boot 3.5, React 19, Model Context Protocol, Chrome Extension MV3, Multi-Tenant SaaS, Stripe Connect" />
+    content="RadTome, LockLint, Postgres Migration Linter, GitHub Actions Marketplace, QuickSnipe, OrgSets, MCP Codex, PrettyPrint, GraalVM Native, Spring Boot 4, Java 25, React 19, Model Context Protocol, Chrome Extension MV3" />
   <meta name="author" content="Rad Tome" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://radtome.github.io/" />
@@ -24,25 +24,36 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://radtome.github.io/" />
   <meta property="og:site_name" content="RadTome" />
-  <meta property="og:title" content="RadTome // The Definitive Blueprint for Modern Enterprise Systems" />
+  <meta property="og:title" content="RadTome // Shipped Systems, DevTools &amp; Engineering Codex" />
   <meta property="og:description"
-    content="Explore verified production software, microservice blueprints, and developer utilities engineered by the RadTome organization." />
-  <meta property="og:image" content="https://radtome.com/social-preview.png" />
+    content="Explore five live production systems—LockLint, QuickSnipe, OrgSets, MCP Codex, and PrettyPrint—plus the 11-article Architectural Codex and 5-cabinet Web Audio arcade." />
+  <meta property="og:image" content="https://radtome.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="RadTome — Software factory ASCII logo and shipped project grid" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="RadTome // Shipped Systems & Engineering Codex" />
+  <meta name="twitter:title" content="RadTome // Shipped Systems &amp; Engineering Codex" />
   <meta name="twitter:description"
-    content="High-utility developer tooling, GraalVM native microservices, and AI protocol infrastructure." />
-  <meta name="twitter:image" content="https://radtome.com/social-preview.png" />
+    content="LockLint, QuickSnipe, OrgSets, MCP Codex, PrettyPrint, and five zero-asset Web Audio arcade cabinets built by RadTome." />
+  <meta name="twitter:image" content="https://radtome.com/og-image.jpg" />
+  <meta name="twitter:image:alt" content="RadTome — Software factory ASCII logo and shipped project grid" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
+  <!-- Fonts: Preload self-hosted Roboto Mono + non-blocking Space Grotesk & Inter -->
+  <link rel="preload" href="assets/fonts/roboto-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+
   <!-- Styles -->
   <link rel="stylesheet" href="assets/css/style.css" />
 
-  <!-- Schema.org JSON-LD for Search Engines -->
+  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,16 +62,20 @@
         "@type": "Organization",
         "@id": "https://radtome.com/#organization",
         "name": "RadTome",
-        "url": "https://radtome.com",
-        "logo": "https://radtome.github.io/assets/favicon.svg",
-        "description": "Software project organization and forge building high-utility developer tooling and enterprise microservice architectures.",
+        "url": "https://radtome.com/",
+        "logo": "https://radtome.com/apple-touch-icon.png",
+        "email": "contact@radtome.com",
+        "description": "Software project organization building the SaaS factory of the future: high-utility developer tools, open-source CI/CD engines, verified browser extensions, and cloud SaaS platforms.",
         "founder": {
           "@type": "Person",
+          "@id": "https://radtome.com/about#person-rad-tome",
           "name": "Rad Tome",
-          "jobTitle": "Lead Systems Architect & Founder"
+          "jobTitle": "Lead Systems Architect & Founder",
+          "url": "https://radtome.com/about"
         },
         "sameAs": [
           "https://github.com/RadTome",
+          "https://github.com/RadTome/LockLint",
           "https://orgsets.com",
           "https://mcp-codex.com",
           "https://prettyprint.radtome.com",
@@ -71,48 +86,86 @@
         "@type": "WebSite",
         "@id": "https://radtome.github.io/#website",
         "url": "https://radtome.github.io/",
-        "name": "RadTome Project Showcase & Codex",
+        "name": "RadTome GitHub Pages Portal",
         "publisher": { "@id": "https://radtome.com/#organization" }
       },
       {
         "@type": "ItemList",
         "name": "RadTome Shipped Systems & Live Artifacts",
+        "numberOfItems": 5,
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
-            "@type": "SoftwareApplication",
+            "@type": "ListItem",
             "position": 1,
-            "name": "OrgSets.com",
-            "operatingSystem": "Web, Cloud",
-            "applicationCategory": "BusinessApplication",
-            "url": "https://orgsets.com",
-            "description": "Multi-tenant hierarchical organizational management platform with automated Stripe Connect ledger auditing."
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "LockLint",
+              "applicationCategory": "DeveloperApplication",
+              "applicationSubCategory": "Postgres Migration Static Analyzer",
+              "operatingSystem": "Linux, macOS, Windows, Web",
+              "softwareVersion": "1.0.3",
+              "url": "https://github.com/marketplace/actions/locklint-postgres-migration-safety",
+              "codeRepository": "https://github.com/RadTome/LockLint",
+              "license": "https://opensource.org/licenses/MIT",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Open-source lock-aware static analyzer for Postgres 9-18 migrations with 34 rules, risk scoring, safe SQL rewrites, and a zero-dependency GitHub Marketplace Action."
+            }
           },
           {
-            "@type": "SoftwareApplication",
+            "@type": "ListItem",
             "position": 2,
-            "name": "QuickSnipe",
-            "operatingSystem": "Chrome Browser",
-            "applicationCategory": "BrowserExtension",
-            "url": "https://chromewebstore.google.com/detail/quicksnipe-1-click-listin/aignalgmmlmnmofabamcdngdopabgkaa",
-            "description": "Chrome Manifest V3 extension powering multi-channel AI listing optimization for Etsy, Depop, and eBay."
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "QuickSnipe",
+              "applicationCategory": "UtilitiesApplication",
+              "applicationSubCategory": "Browser Extension",
+              "operatingSystem": "Chrome, Edge, Brave, Opera",
+              "softwareVersion": "1.4.0",
+              "url": "https://chromewebstore.google.com/detail/quicksnipe-ai-listing-res/aignalgmmlmnmofabamcdngdopabgkaa",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Multimodal vision listing studio and Chrome Manifest V3 extension with mobile QR sync for Etsy, eBay, Amazon, Walmart, and Grailed sellers."
+            }
           },
           {
-            "@type": "SoftwareApplication",
+            "@type": "ListItem",
             "position": 3,
-            "name": "MCP Codex",
-            "operatingSystem": "Web, Edge",
-            "applicationCategory": "DeveloperApplication",
-            "url": "https://mcp-codex.com",
-            "description": "Definitive directory and implementation blueprints for Model Context Protocol (MCP) servers."
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "OrgSets.com",
+              "applicationCategory": "BusinessApplication",
+              "applicationSubCategory": "Multi-tenant SaaS Platform",
+              "operatingSystem": "Web",
+              "softwareVersion": "1.0.0",
+              "url": "https://orgsets.com",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Hierarchical multi-tenant platform powered by Java 25, Spring Boot 4.1 GraalVM Native, React 19, MongoDB, and Stripe Connect ledger auditing."
+            }
           },
           {
-            "@type": "SoftwareApplication",
+            "@type": "ListItem",
             "position": 4,
-            "name": "PrettyPrint",
-            "operatingSystem": "Web Browser",
-            "applicationCategory": "DeveloperApplication",
-            "url": "https://prettyprint.radtome.com",
-            "description": "Zero-telemetry, local-first developer utility for instant recursive JSON and XML formatting."
+            "item": {
+              "@type": "WebSite",
+              "name": "MCP Codex",
+              "url": "https://mcp-codex.com",
+              "description": "Curated Model Context Protocol (MCP) server directory and integration blueprints connecting autonomous agents to enterprise systems."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "WebApplication",
+              "name": "PrettyPrint",
+              "applicationCategory": "UtilitiesApplication",
+              "applicationSubCategory": "Formatter",
+              "operatingSystem": "Web",
+              "softwareVersion": "1.0.0",
+              "url": "https://prettyprint.radtome.com",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "description": "Zero-telemetry, 100% in-browser JSON and recursive XML developer formatter with syntax highlighting."
+            }
           }
         ]
       }
@@ -122,10 +175,12 @@
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Animated Background Canvas -->
   <canvas id="tron-canvas" aria-hidden="true"></canvas>
 
-  <!-- CRT Scanline & Screen Texture Overlay -->
+  <!-- Subtle CRT Scanline & Vignette Overlay -->
   <div id="crt-overlay" class="crt-overlay" aria-hidden="true">
     <div class="crt-scanline"></div>
     <div class="crt-texture"></div>
@@ -133,11 +188,12 @@
   </div>
 
   <div class="app-container">
-    <!-- Header / Navbar -->
+    <!-- Sticky Header / Navigation -->
     <header class="site-header" role="banner">
       <div class="container header-inner">
-        <a href="https://radtome.com" class="brand-logo" title="Visit RadTome Official Forge">
-          <svg class="brand-svg-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <a href="https://radtome.com" class="brand-logo" title="Visit RadTome Official Forge" rel="noopener">
+          <svg class="brand-svg-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
             <rect x="2.5" y="2.5" width="59" height="59" rx="14" fill="#0b0b12" stroke="#ffb020" stroke-width="2.5" />
             <path
               d="M17 14 L36 14 C44 14, 49 18, 49 26 C49 32, 45 36, 38 37 L49 50 L40 50 L30.5 38 L25 38 L25 50 L17 50 Z M25 21 L25 31 L35 31 C39 31, 41 29, 41 26 C41 23, 39 21, 35 21 Z"
@@ -151,592 +207,1192 @@
               </linearGradient>
             </defs>
           </svg>
-          <span class="brand-name">RadTome</span>
+          <span class="brand-text">
+            <span class="brand-name">RadTome</span>
+            <span class="brand-sub">SYS // 2.5.0</span>
+          </span>
         </a>
 
         <nav class="site-nav" aria-label="Main Navigation">
           <ul class="nav-links">
-            <li><a href="#systems" class="nav-link"><span>//</span> Shipped Systems</a></li>
-            <li><a href="#codex" class="nav-link"><span>//</span> Architectural Codex</a></li>
-            <li><a href="#etymology" class="nav-link"><span>//</span> Philosophy</a></li>
-            <li><a href="#backlinks" class="nav-link"><span>//</span> Ecosystem</a></li>
-            <li><a href="https://radtome.com/articles" class="nav-link" target="_blank" rel="noopener"><span>//</span>
-                Articles ↗</a></li>
+            <li><a href="#systems" class="nav-link"><span class="nav-idx">01</span> Systems</a></li>
+            <li><a href="#arcade" class="nav-link"><span class="nav-idx">02</span> Arcade</a></li>
+            <li><a href="#codex" class="nav-link"><span class="nav-idx">03</span> Codex</a></li>
+            <li><a href="#about" class="nav-link"><span class="nav-idx">04</span> About</a></li>
+            <li><a href="#ecosystem" class="nav-link"><span class="nav-idx">05</span> Ecosystem</a></li>
           </ul>
         </nav>
 
         <div class="nav-actions">
-          <button id="toggle-crt-btn" class="btn-icon" title="Toggle CRT Scanline Overlay"
-            aria-label="Toggle CRT Scanlines" aria-pressed="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
+          <button id="toggle-crt-btn" class="btn-icon" type="button" title="Toggle CRT Scanline Overlay"
+            aria-label="Toggle CRT scanlines" aria-pressed="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
               <line x1="8" y1="21" x2="16" y2="21"></line>
               <line x1="12" y1="17" x2="12" y2="21"></line>
             </svg>
           </button>
           <a href="https://radtome.com" class="btn-primary-link" target="_blank" rel="noopener">
-            <span>radtome.com ↗</span>
+            <span>radtome.com</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
           </a>
+          <button id="mobile-menu-btn" class="btn-icon mobile-menu-btn" type="button" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
         </div>
       </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#systems" class="mobile-nav-link"><span>01 //</span> Shipped Systems</a>
+          <a href="#arcade" class="mobile-nav-link"><span>02 //</span> Browser Arcade</a>
+          <a href="#codex" class="mobile-nav-link"><span>03 //</span> Architectural Codex</a>
+          <a href="#about" class="mobile-nav-link"><span>04 //</span> Philosophy &amp; Founder</a>
+          <a href="#ecosystem" class="mobile-nav-link"><span>05 //</span> Ecosystem Directory</a>
+          <a href="https://radtome.com/articles" class="mobile-nav-link mobile-nav-ext" target="_blank" rel="noopener">
+            <span>EXT //</span> radtome.com/articles ↗
+          </a>
+        </div>
+      </nav>
     </header>
 
     <!-- Main Content -->
-    <main id="main-content" role="main">
-      <!-- Hero Section -->
+    <main id="main-content" role="main" tabindex="-1">
+      <!-- Asymmetric Split Hero -->
       <section class="hero-section" aria-labelledby="hero-title">
         <div class="container">
-          <div class="sys-prompt-badge">
-            <span class="pulse-dot"></span>
-            <span>SYS://RADTOME.ORG &gt; PARENT_FORGE_ACTIVE</span>
+          <div class="hero-grid">
+            <!-- Left Column: Editorial Headline & Direct CTAs -->
+            <div class="hero-copy">
+              <div class="sys-status-line">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>SYS://RADTOME.ORG // BUILD 2.5.0</span>
+                <span class="status-sep">/</span>
+                <span class="status-meta">5 SYSTEMS ONLINE</span>
+              </div>
+
+              <h1 id="hero-title" class="hero-title">
+                High-utility software built for
+                <span class="title-accent">precision over polish.</span>
+              </h1>
+
+              <p class="hero-lead">
+                <strong>RadTome</strong> builds the SaaS factory of the future: open-source CI/CD safety engines,
+                <strong>GraalVM native microservices</strong>, verified <strong>Chrome Manifest V3</strong> extensions,
+                and local-first developer utilities. We handle the locks, multi-tenancy, and edge infrastructure so
+                engineers ship without the noise.
+              </p>
+
+              <div class="hero-ctas">
+                <a href="#systems" class="btn-solid">
+                  <span>Explore Shipped Systems</span>
+                  <span class="cta-count">[5]</span>
+                </a>
+                <a href="https://radtome.github.io/LockLint/analyzer" class="btn-outline" target="_blank"
+                  rel="noopener">
+                  <span>LockLint Playground ↗</span>
+                </a>
+                <a href="https://radtome.com" class="btn-ghost" target="_blank" rel="noopener">
+                  <span>radtome.com ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Interactive Telemetry Console -->
+            <div class="terminal-frame hud-corners" aria-label="Interactive RadTome System Console">
+              <div class="terminal-bar">
+                <div class="terminal-id">
+                  <span class="term-square" aria-hidden="true"></span>
+                  <span>radtome_terminal v2.5.0</span>
+                </div>
+                <span class="terminal-clock tabular-nums" id="telemetry-clock">2026-12-26 00:00:00 UTC</span>
+              </div>
+
+              <div class="terminal-tabs" role="tablist" aria-label="Terminal views">
+                <button type="button" class="term-tab active" role="tab" id="tab-manifest" aria-selected="true"
+                  aria-controls="panel-manifest" data-term-tab="manifest">
+                  --manifest
+                </button>
+                <button type="button" class="term-tab" role="tab" id="tab-arcade" aria-selected="false"
+                  aria-controls="panel-arcade" data-term-tab="arcade">
+                  --arcade
+                </button>
+                <button type="button" class="term-tab" role="tab" id="tab-stack" aria-selected="false"
+                  aria-controls="panel-stack" data-term-tab="stack">
+                  --stack
+                </button>
+              </div>
+
+              <div class="terminal-body">
+                <!-- Panel 1: Shipped Manifest -->
+                <div id="panel-manifest" class="term-panel" role="tabpanel" aria-labelledby="tab-manifest">
+                  <div class="t-line"><span class="t-prompt">$&gt;</span><span class="t-cmd">sysinfo --shipped-artifacts</span></div>
+                  <div class="t-rows">
+                    <div class="t-row">
+                      <span class="t-ok">[OK]</span>
+                      <span class="t-key">LockLint v1.0.3</span>
+                      <span class="t-val">Postgres DDL linter · GitHub Action</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[OK]</span>
+                      <span class="t-key">QuickSnipe v1.4.0</span>
+                      <span class="t-val">Vision Snipe &amp; QR sync · MV3</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[OK]</span>
+                      <span class="t-key">OrgSets v1.0.0</span>
+                      <span class="t-val">Spring Boot 4 GraalVM · React 19</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[OK]</span>
+                      <span class="t-key">MCP Codex v2026.1</span>
+                      <span class="t-val">MCP server hub · Cloudflare Edge</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[OK]</span>
+                      <span class="t-key">PrettyPrint v1.0.0</span>
+                      <span class="t-val">0-telemetry JSON/XML formatter</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 2: Arcade Cabinets -->
+                <div id="panel-arcade" class="term-panel" role="tabpanel" aria-labelledby="tab-arcade" hidden>
+                  <div class="t-line"><span class="t-prompt">$&gt;</span><span class="t-cmd">ls /arcade/cabinets --zero-assets</span></div>
+                  <div class="t-rows">
+                    <div class="t-row">
+                      <span class="t-ok">[01]</span>
+                      <span class="t-key">Deadhead Ants</span>
+                      <span class="t-val">Stigmergy sim · 6 Web Audio jams</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[02]</span>
+                      <span class="t-key">Catapult Chaos 3D</span>
+                      <span class="t-val">Pinhole 3D perspective physics</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[03]</span>
+                      <span class="t-key">Neon Survivor</span>
+                      <span class="t-val">Bullet-heaven · XP upgrade drafts</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[04]</span>
+                      <span class="t-key">Doom Runner</span>
+                      <span class="t-val">2.5D DDA raycaster · Drop-D metal</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[05]</span>
+                      <span class="t-key">Beat Block</span>
+                      <span class="t-val">6-stem synthwave · AudioContext clock</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 3: Stack Benchmarks -->
+                <div id="panel-stack" class="term-panel" role="tabpanel" aria-labelledby="tab-stack" hidden>
+                  <div class="t-line"><span class="t-prompt">$&gt;</span><span class="t-cmd">bench --production-metrics</span></div>
+                  <div class="t-rows">
+                    <div class="t-row">
+                      <span class="t-ok">[AOT]</span>
+                      <span class="t-key">GraalVM Startup</span>
+                      <span class="t-val tabular-nums">18ms (vs 4,820ms HotSpot JVM)</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[MEM]</span>
+                      <span class="t-key">Native RSS Idle</span>
+                      <span class="t-val tabular-nums">36MB (vs 385MB HotSpot JVM)</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[DDL]</span>
+                      <span class="t-key">LockLint Ruleset</span>
+                      <span class="t-val tabular-nums">34 rules (MS001–MS034), PG 9–18</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[PRV]</span>
+                      <span class="t-key">Local Utilities</span>
+                      <span class="t-val tabular-nums">0 bytes transmitted to servers</span>
+                    </div>
+                    <div class="t-row">
+                      <span class="t-ok">[DOC]</span>
+                      <span class="t-key">Codex Dispatches</span>
+                      <span class="t-val tabular-nums">11 verified engineering blueprints</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="t-footer-prompt">
+                  <span class="t-prompt">$&gt;</span>
+                  <span class="t-muted">"Radical knowledge made permanent."</span>
+                  <span class="t-cursor" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <h1 id="hero-title" class="hero-title">
-            THE DEFINITIVE BLUEPRINT FOR <br />
-            <span class="gradient-text">MODERN ENTERPRISE SYSTEMS</span>
-          </h1>
-
-          <p class="hero-lead">
-            <strong>RadTome</strong> is a specialized software organization engineering
-            <strong>high-utility developer tooling</strong>, <strong>enterprise microservice architectures</strong>,
-            and <strong>the SaaS factory of the future</strong>. We build the hardened foundation—AOT compilation,
-            multi-tenancy, compliance, and edge infrastructure—so developers can ship radical products.
-          </p>
-
-          <!-- Interactive Terminal Box -->
-          <div class="terminal-box" aria-label="Live System Terminal">
-            <div class="terminal-bar">
-              <div class="terminal-dots">
-                <span class="terminal-dot dot-red"></span>
-                <span class="terminal-dot dot-yellow"></span>
-                <span class="terminal-dot dot-green"></span>
+          <!-- Hairline 4-Column Telemetry Spec Strip -->
+          <div class="telemetry-strip" role="list" aria-label="Key production metrics">
+            <div class="telemetry-cell" role="listitem">
+              <div class="telemetry-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
               </div>
-              <span class="terminal-title">radtome-telemetry-console v2.4.0</span>
-              <span class="terminal-title" id="telemetry-clock">2026-09-13 UTC</span>
+              <div>
+                <div class="telemetry-val tabular-nums">5 SHIPPED</div>
+                <div class="telemetry-lbl">Live Production Systems</div>
+              </div>
             </div>
-            <div class="terminal-content">
-              <div class="terminal-line">
-                <span class="t-prompt">guest@radtome:~$</span>
-                <span class="t-cmd">sysinfo --accomplishments --shipped-systems</span>
+            <div class="telemetry-cell" role="listitem">
+              <div class="telemetry-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
               </div>
-              <div class="terminal-line">
-                <span class="t-out">
-                  <span class="t-badge">ACTIVE</span> Verified 4 Production Systems deployed across Chrome Web Store,
-                  Cloudflare Edge, and GraalVM Native runtimes.
+              <div>
+                <div class="telemetry-val tabular-nums">34 LOCK RULES</div>
+                <div class="telemetry-lbl">LockLint Postgres 9–18</div>
+              </div>
+            </div>
+            <div class="telemetry-cell" role="listitem">
+              <div class="telemetry-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="telemetry-val">JAVA 25 / AOT</div>
+                <div class="telemetry-lbl">Spring Boot 4 GraalVM</div>
+              </div>
+            </div>
+            <div class="telemetry-cell" role="listitem">
+              <div class="telemetry-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="telemetry-val tabular-nums">5 CABINETS</div>
+                <div class="telemetry-lbl">Zero-Asset Web Audio Arcade</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Shipped Production Systems -->
+      <section id="systems" class="section-band" aria-labelledby="systems-title">
+        <div class="container">
+          <div class="section-head-row">
+            <div class="section-header">
+              <div class="section-tag"><span>01</span> sysinfo --accomplishments --shipped-systems</div>
+              <h2 id="systems-title" class="section-title">Shipped Production Systems</h2>
+              <p class="section-sub">
+                Verified open-source CI/CD analyzers, enterprise platforms, browser extensions, and local-first tools.
+                Toggle any card between live UI capture and architecture schematic.
+              </p>
+            </div>
+            <div class="filter-toolbar" role="group" aria-label="Filter shipped systems by category">
+              <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All [5]</button>
+              <button type="button" class="filter-btn" data-project-filter="oss" aria-pressed="false">Open Source &amp; CI</button>
+              <button type="button" class="filter-btn" data-project-filter="saas" aria-pressed="false">SaaS</button>
+              <button type="button" class="filter-btn" data-project-filter="extension" aria-pressed="false">Extensions</button>
+              <button type="button" class="filter-btn" data-project-filter="devtools" aria-pressed="false">DevTools &amp; AI</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- 1. LockLint (Featured Flagship spanning 2 columns on desktop) -->
+            <article class="project-card project-card-featured hud-corners" data-category="oss devtools"
+              data-media-name="LockLint">
+              <div class="card-top-bar">
+                <span class="card-ref"><span class="ref-dot" aria-hidden="true"></span> SYS_REF // locklint</span>
+                <span class="card-top-meta">
+                  <span class="badge-new">★ NEW SHIP</span>
+                  <span class="project-version tabular-nums">[v1.0.3]</span>
                 </span>
               </div>
-              <div class="terminal-line">
-                <span class="t-prompt">guest@radtome:~$</span>
-                <span class="t-cmd">cat philosophy.txt</span>
-              </div>
-              <div class="terminal-line">
-                <span class="t-out">
-                  "Radical knowledge made permanent. High utility. Low maintenance. Zero fluff."
-                </span>
-              </div>
-            </div>
-          </div>
 
-          <!-- Telemetry Stats Cards -->
-          <div class="telemetry-bar">
-            <div class="telemetry-card">
-              <div class="telemetry-icon">⚡</div>
-              <div>
-                <div class="telemetry-val">4 SHIPPED</div>
-                <div class="telemetry-lbl">Live Production Artifacts</div>
+              <div class="featured-split">
+                <div class="card-media-col">
+                  <div class="card-media-wrapper">
+                    <img src="assets/images/projects/locklint.webp"
+                      alt="LockLint Postgres migration static analyzer interface preview"
+                      class="card-img" width="1280" height="720" loading="lazy" decoding="async"
+                      data-shot-src="assets/images/projects/locklint.webp"
+                      data-shot-alt="LockLint Postgres migration static analyzer interface preview"
+                      data-schem-src="assets/images/projects/locklint-schematic.svg"
+                      data-schem-alt="LockLint pipeline schematic: Postgres migration SQL analyzed through 34 lock-aware rules (MS001-MS034) into ACCESS EXCLUSIVE detection, safe SQL rewrites, and GitHub Action PR gate with SARIF reporting" />
+                    <div class="media-badges">
+                      <span class="card-status-badge status-live">GITHUB MARKETPLACE</span>
+                      <span class="card-status-badge status-sub">OPEN SOURCE · MIT</span>
+                    </div>
+                    <span class="media-index tabular-nums" data-media-index>01/02</span>
+                  </div>
+                  <div class="media-toggle-bar" role="group" aria-label="LockLint preview mode">
+                    <button type="button" class="media-toggle-btn active" data-media-mode="shot" aria-pressed="true">
+                      Screenshot
+                    </button>
+                    <button type="button" class="media-toggle-btn" data-media-mode="schem" aria-pressed="false">
+                      Lock Engine Schematic
+                    </button>
+                  </div>
+                </div>
+
+                <div class="card-body">
+                  <div class="card-title-block">
+                    <h3 class="project-title">LockLint</h3>
+                    <div class="project-tagline">Lock-Aware Static Analyzer &amp; Safe Rewriter for Postgres Migrations</div>
+                  </div>
+                  <p class="project-desc">
+                    Open-source Postgres migration safety engine that catches production-locking DDL before it merges.
+                    Evaluates 34 rules (<code>MS001–MS034</code>) across Postgres 9–18, models exact lock modes
+                    (<code>ACCESS EXCLUSIVE</code>, <code>SHARE</code>), scores risk, and generates safe
+                    expand/backfill/contract SQL rewrites. Ships as a zero-dependency Node 24 GitHub Marketplace Action
+                    (SARIF, annotations &amp; sticky PR comments), npm CLI, Editor LSP, TypeScript library, and 100%
+                    in-browser playground.
+                  </p>
+                  <div class="tags-list">
+                    <span class="tech-tag">GitHub Marketplace</span>
+                    <span class="tech-tag">PostgreSQL 9–18</span>
+                    <span class="tech-tag">34 Lock Rules</span>
+                    <span class="tech-tag">Safe Rewrites</span>
+                    <span class="tech-tag">SARIF</span>
+                    <span class="tech-tag">CLI &amp; LSP</span>
+                    <span class="tech-tag">MIT</span>
+                  </div>
+                  <div class="card-metrics">
+                    <div class="metric-item">
+                      <span class="metric-label">Ruleset</span>
+                      <span class="metric-value tabular-nums">34 Rules (MS001–MS034)</span>
+                    </div>
+                    <div class="metric-item">
+                      <span class="metric-label">Action</span>
+                      <span class="metric-value">Node 24 · Zero Deps</span>
+                    </div>
+                    <div class="metric-item">
+                      <span class="metric-label">Targets</span>
+                      <span class="metric-value">Action / CLI / LSP / Web</span>
+                    </div>
+                    <div class="metric-item">
+                      <span class="metric-label">Postgres</span>
+                      <span class="metric-value">Versions 9–18 · Offline</span>
+                    </div>
+                  </div>
+                  <div class="card-actions">
+                    <a href="https://github.com/marketplace/actions/locklint-postgres-migration-safety" target="_blank"
+                      rel="noopener" class="btn-card-primary">GitHub Marketplace ↗</a>
+                    <a href="https://radtome.github.io/LockLint/analyzer" target="_blank" rel="noopener"
+                      class="btn-card-secondary">Live Playground ↗</a>
+                    <a href="https://github.com/RadTome/LockLint" target="_blank" rel="noopener"
+                      class="btn-card-secondary">Repo</a>
+                    <a href="https://www.npmjs.com/package/locklint" target="_blank" rel="noopener"
+                      class="btn-card-secondary">npm CLI</a>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div class="telemetry-card">
-              <div class="telemetry-icon">☕</div>
-              <div>
-                <div class="telemetry-val">GRAALVM AOT</div>
-                <div class="telemetry-lbl">Spring Boot 3.5 Native</div>
+            </article>
+
+            <!-- 2. QuickSnipe -->
+            <article class="project-card" data-category="extension devtools">
+              <div class="card-top-bar">
+                <span class="card-ref"><span class="ref-dot" aria-hidden="true"></span> SYS_REF // quicksnipe</span>
+                <span class="project-version tabular-nums">[v1.4.0]</span>
               </div>
-            </div>
-            <div class="telemetry-card">
-              <div class="telemetry-icon">🛡️</div>
-              <div>
-                <div class="telemetry-val">VERIFIED MV3</div>
-                <div class="telemetry-lbl">Chrome Web Store</div>
+              <div class="card-media-wrapper">
+                <img src="assets/images/projects/quicksnipe.webp"
+                  alt="QuickSnipe Chrome Web Store extension preview interface"
+                  class="card-img" width="1280" height="720" loading="lazy" decoding="async"
+                  data-shot-src="assets/images/projects/quicksnipe.webp"
+                  data-shot-alt="QuickSnipe Chrome Web Store extension preview interface"
+                  data-schem-src="assets/images/projects/quicksnipe-schematic.svg"
+                  data-schem-alt="QuickSnipe pipeline schematic: product photo capture, multimodal vision inference, generated marketplace listing, QR photo sync bridge, and competitor sales velocity chart" />
+                <div class="media-badges">
+                  <span class="card-status-badge status-live">CHROME STORE</span>
+                  <span class="card-status-badge status-sub">MANIFEST V3</span>
+                </div>
+                <span class="media-index tabular-nums" data-media-index>01/02</span>
               </div>
-            </div>
-            <div class="telemetry-card">
-              <div class="telemetry-icon">🌐</div>
-              <div>
-                <div class="telemetry-val">EDGE NATIVE</div>
-                <div class="telemetry-lbl">Cloudflare & Fly.io</div>
+              <div class="media-toggle-bar" role="group" aria-label="QuickSnipe preview mode">
+                <button type="button" class="media-toggle-btn active" data-media-mode="shot" aria-pressed="true">Screenshot</button>
+                <button type="button" class="media-toggle-btn" data-media-mode="schem" aria-pressed="false">Pipeline Schematic</button>
               </div>
-            </div>
+              <div class="card-body">
+                <div class="card-title-block">
+                  <h3 class="project-title">QuickSnipe</h3>
+                  <div class="project-tagline">Multimodal Vision Snipe &amp; AI Listing Studio</div>
+                </div>
+                <p class="project-desc">
+                  Specialized multi-channel e-commerce extension for sellers on Etsy, eBay, Amazon, Walmart, and
+                  Grailed. Features live Photo-to-Listing multimodal Vision Snipe, real-time mobile QR photo sync,
+                  competitor sales velocity estimation, review flaw mining, and cross-platform profit calculations.
+                </p>
+                <div class="tags-list">
+                  <span class="tech-tag">Chrome Web Store</span>
+                  <span class="tech-tag">Manifest V3</span>
+                  <span class="tech-tag">Vision AI</span>
+                  <span class="tech-tag">QR Sync Bridge</span>
+                  <span class="tech-tag">Gemini / OpenAI / Groq</span>
+                </div>
+                <div class="card-metrics">
+                  <div class="metric-item">
+                    <span class="metric-label">Platform</span>
+                    <span class="metric-value">Chrome Extension</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Engines</span>
+                    <span class="metric-value">Gemini / OpenAI / Groq</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Workspace</span>
+                    <span class="metric-value">SidePanel API</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Markets</span>
+                    <span class="metric-value">Etsy / eBay / Amazon / Walmart</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="https://chromewebstore.google.com/detail/quicksnipe-ai-listing-res/aignalgmmlmnmofabamcdngdopabgkaa"
+                    target="_blank" rel="noopener" class="btn-card-primary">Chrome Web Store ↗</a>
+                  <a href="https://github.com/RadTome/QuickSnipe-support" target="_blank" rel="noopener"
+                    class="btn-card-secondary">GitHub Support</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. OrgSets.com -->
+            <article class="project-card" data-category="saas">
+              <div class="card-top-bar">
+                <span class="card-ref"><span class="ref-dot" aria-hidden="true"></span> SYS_REF // orgsets</span>
+                <span class="project-version tabular-nums">[v1.0.0]</span>
+              </div>
+              <div class="card-media-wrapper">
+                <img src="assets/images/projects/orgsets.webp"
+                  alt="OrgSets.com multi-tenant SaaS platform preview interface"
+                  class="card-img" width="1280" height="720" loading="lazy" decoding="async"
+                  data-shot-src="assets/images/projects/orgsets.webp"
+                  data-shot-alt="OrgSets.com multi-tenant SaaS platform preview interface"
+                  data-schem-src="assets/images/projects/orgsets-schematic.svg"
+                  data-schem-alt="OrgSets architecture schematic: hierarchical tenant tree with root, regional and chapter nodes, democratic governance ballot, compliance vault, and Stripe Connect ledger panels" />
+                <div class="media-badges">
+                  <span class="card-status-badge status-live">PRODUCTION SAAS</span>
+                  <span class="card-status-badge status-sub">SPRING BOOT 4 + REACT 19</span>
+                </div>
+                <span class="media-index tabular-nums" data-media-index>01/02</span>
+              </div>
+              <div class="media-toggle-bar" role="group" aria-label="OrgSets.com preview mode">
+                <button type="button" class="media-toggle-btn active" data-media-mode="shot" aria-pressed="true">Screenshot</button>
+                <button type="button" class="media-toggle-btn" data-media-mode="schem" aria-pressed="false">Topology Schematic</button>
+              </div>
+              <div class="card-body">
+                <div class="card-title-block">
+                  <h3 class="project-title">OrgSets.com</h3>
+                  <div class="project-tagline">Professional Hierarchical Multi-Tenant Platform</div>
+                </div>
+                <p class="project-desc">
+                  Full-stack multi-tenant platform bridging casual social groups and enterprise software. Scalable
+                  hierarchical workspace supporting node/sub-node headquarters, democratic governance elections,
+                  compliance vaults, communication pulse alerts, and automated Stripe Connect ledger auditing.
+                </p>
+                <div class="tags-list">
+                  <span class="tech-tag">Java 25</span>
+                  <span class="tech-tag">Spring Boot 4.1</span>
+                  <span class="tech-tag">GraalVM Native</span>
+                  <span class="tech-tag">React 19</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Stripe Connect</span>
+                </div>
+                <div class="card-metrics">
+                  <div class="metric-item">
+                    <span class="metric-label">Backend</span>
+                    <span class="metric-value">GraalVM / Spring Boot 4</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Frontend</span>
+                    <span class="metric-value">React 19 + Tailwind v4</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Billing</span>
+                    <span class="metric-value">Stripe Connect &amp; Ledgers</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Hosting</span>
+                    <span class="metric-value">Fly.io + Cloud Services</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="https://orgsets.com" target="_blank" rel="noopener" class="btn-card-primary">Visit OrgSets.com ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. MCP Codex -->
+            <article class="project-card" data-category="devtools oss">
+              <div class="card-top-bar">
+                <span class="card-ref"><span class="ref-dot" aria-hidden="true"></span> SYS_REF // mcp_codex</span>
+                <span class="project-version tabular-nums">[v2026.1]</span>
+              </div>
+              <div class="card-media-wrapper">
+                <img src="assets/images/projects/mcp-codex.webp"
+                  alt="MCP Codex Model Context Protocol server directory preview"
+                  class="card-img" width="1280" height="720" loading="lazy" decoding="async"
+                  data-shot-src="assets/images/projects/mcp-codex.webp"
+                  data-shot-alt="MCP Codex Model Context Protocol server directory preview"
+                  data-schem-src="assets/images/projects/mcp-codex-schematic.svg"
+                  data-schem-alt="MCP Codex network schematic: central hub linked to PostgreSQL, Stripe, Sentry, Cloudflare, MySQL and GitHub MCP servers, with integration tutorial panel and directory table" />
+                <div class="media-badges">
+                  <span class="card-status-badge status-live">LIVE DIRECTORY</span>
+                  <span class="card-status-badge status-sub">EDGE RUNTIME</span>
+                </div>
+                <span class="media-index tabular-nums" data-media-index>01/02</span>
+              </div>
+              <div class="media-toggle-bar" role="group" aria-label="MCP Codex preview mode">
+                <button type="button" class="media-toggle-btn active" data-media-mode="shot" aria-pressed="true">Screenshot</button>
+                <button type="button" class="media-toggle-btn" data-media-mode="schem" aria-pressed="false">Server Graph Schematic</button>
+              </div>
+              <div class="card-body">
+                <div class="card-title-block">
+                  <h3 class="project-title">MCP Codex</h3>
+                  <div class="project-tagline">Definitive Model Context Protocol Server Directory</div>
+                </div>
+                <p class="project-desc">
+                  High-authority live developer directory and step-by-step integration tutorials for the Model Context
+                  Protocol (MCP). Guides developers in connecting OpenAI Codex, Claude, and agentic LLMs to PostgreSQL,
+                  MySQL, Stripe, Sentry, Cloudflare, and custom enterprise tools.
+                </p>
+                <div class="tags-list">
+                  <span class="tech-tag">Model Context Protocol</span>
+                  <span class="tech-tag">LLM Tooling</span>
+                  <span class="tech-tag">Claude MCP</span>
+                  <span class="tech-tag">Cloudflare Pages</span>
+                  <span class="tech-tag">IndexNow</span>
+                </div>
+                <div class="card-metrics">
+                  <div class="metric-item">
+                    <span class="metric-label">Type</span>
+                    <span class="metric-value">Knowledge Hub &amp; Index</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Runtime</span>
+                    <span class="metric-value">Cloudflare Edge</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Index</span>
+                    <span class="metric-value">Curated MCP Servers</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Protocol</span>
+                    <span class="metric-value">JSON-RPC 2.0 (stdio/SSE)</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="https://mcp-codex.com" target="_blank" rel="noopener" class="btn-card-primary">Visit MCP-Codex.com ↗</a>
+                  <a href="https://github.com/RadTome/mcp-codex-support" target="_blank" rel="noopener"
+                    class="btn-card-secondary">GitHub Support</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. PrettyPrint -->
+            <article class="project-card" data-category="devtools">
+              <div class="card-top-bar">
+                <span class="card-ref"><span class="ref-dot" aria-hidden="true"></span> SYS_REF // prettyprint</span>
+                <span class="project-version tabular-nums">[v1.0.0]</span>
+              </div>
+              <div class="card-media-wrapper">
+                <img src="assets/images/projects/prettyprint.webp"
+                  alt="PrettyPrint zero-telemetry JSON and XML formatter interface"
+                  class="card-img" width="1280" height="720" loading="lazy" decoding="async"
+                  data-shot-src="assets/images/projects/prettyprint.webp"
+                  data-shot-alt="PrettyPrint zero-telemetry JSON and XML formatter interface"
+                  data-schem-src="assets/images/projects/prettyprint-schematic.svg"
+                  data-schem-alt="PrettyPrint formatter schematic: minified JSON payload passing through a recursive in-browser parse engine into a syntax-highlighted indented tree, with a zero-bytes-transmitted privacy panel" />
+                <div class="media-badges">
+                  <span class="card-status-badge status-live">LIVE UTILITY</span>
+                  <span class="card-status-badge status-sub">LOCAL-FIRST</span>
+                </div>
+                <span class="media-index tabular-nums" data-media-index>01/02</span>
+              </div>
+              <div class="media-toggle-bar" role="group" aria-label="PrettyPrint preview mode">
+                <button type="button" class="media-toggle-btn active" data-media-mode="shot" aria-pressed="true">Screenshot</button>
+                <button type="button" class="media-toggle-btn" data-media-mode="schem" aria-pressed="false">Formatter Schematic</button>
+              </div>
+              <div class="card-body">
+                <div class="card-title-block">
+                  <h3 class="project-title">PrettyPrint</h3>
+                  <div class="project-tagline">Zero-Config Local-First Developer Formatter</div>
+                </div>
+                <p class="project-desc">
+                  Ultra-fast developer utility for instant formatting and syntax highlighting of complex JSON and nested
+                  XML structures. Runs 100% in-browser with zero telemetry or tracking, guaranteeing developer code and
+                  private enterprise payloads never leave client memory.
+                </p>
+                <div class="tags-list">
+                  <span class="tech-tag">Local-First</span>
+                  <span class="tech-tag">Zero Telemetry</span>
+                  <span class="tech-tag">JSON / XML</span>
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Syntax Highlighting</span>
+                </div>
+                <div class="card-metrics">
+                  <div class="metric-item">
+                    <span class="metric-label">Privacy</span>
+                    <span class="metric-value">100% In-Browser</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Engine</span>
+                    <span class="metric-value">Recursive XML / JSON</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Deploy</span>
+                    <span class="metric-value">Cloudflare Pages</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-label">Telemetry</span>
+                    <span class="metric-value tabular-nums">0 bytes transmitted</span>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <a href="https://prettyprint.radtome.com" target="_blank" rel="noopener" class="btn-card-primary">Launch PrettyPrint ↗</a>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Shipped Systems Section -->
-      <section id="systems" class="container" aria-labelledby="systems-title">
-        <div class="section-header">
-          <div class="section-tag">sysinfo --accomplishments --shipped-systems</div>
-          <h2 id="systems-title" class="section-title">SHIPPED PRODUCTION SYSTEMS</h2>
-          <p class="section-sub">
-            Verified enterprise platforms, browser extensions, developer directories, and local-first utilities
-            maintained by RadTome.
-          </p>
-          <div class="section-line"></div>
-        </div>
-
-        <!-- Category Filters -->
-        <div class="filter-container" role="toolbar" aria-label="Project Categories">
-          <button class="filter-btn active" data-filter="all">All Systems [4]</button>
-          <button class="filter-btn" data-filter="saas">SaaS Platforms</button>
-          <button class="filter-btn" data-filter="extension">Browser Extensions</button>
-          <button class="filter-btn" data-filter="devtools">Developer Tools</button>
-          <button class="filter-btn" data-filter="mcp">AI &amp; MCP</button>
-        </div>
-
-        <!-- Project Grid -->
-        <div class="projects-grid">
-          <!-- QuickSnipe -->
-          <article class="project-card" data-category="extension mcp">
-            <div class="card-media-wrapper">
-              <img src="assets/images/projects/quicksnipe.png" alt="QuickSnipe Chrome Web Store Extension Interface"
-                class="card-img" loading="lazy" />
-              <span class="card-status-badge">CHROME STORE</span>
-            </div>
-            <div class="card-body">
-              <div class="card-header-row">
-                <h3 class="project-title">QuickSnipe</h3>
-                <span class="project-version">v1.3.0</span>
-              </div>
-              <div class="project-tagline">AI Listing Studio &amp; Competitor Sniper</div>
-              <p class="project-desc">
-                Specialized multi-channel e-commerce extension for professional resellers on Etsy, Depop, and eBay.
-                Features sales velocity estimation, automated AI listing generation, review flaw mining, and
-                cross-platform profit calculations.
-              </p>
-              <div class="card-metrics">
-                <div class="metric-item">
-                  <span class="metric-label">Platform</span>
-                  <span class="metric-value">Chrome MV3</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Engines</span>
-                  <span class="metric-value">Gemini / GPT-4o / Groq</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Workspace</span>
-                  <span class="metric-value">SidePanel API</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Security</span>
-                  <span class="metric-value">Strict CSP &amp; CSP3</span>
-                </div>
-              </div>
-              <div class="tags-list">
-                <span class="tech-tag">Chrome Web Store</span>
-                <span class="tech-tag">Manifest V3</span>
-                <span class="tech-tag">Gemini AI</span>
-                <span class="tech-tag">Side Panel</span>
-                <span class="tech-tag">ExtensionPay</span>
-              </div>
-              <div class="card-actions">
-                <a href="https://chromewebstore.google.com/detail/quicksnipe-1-click-listin/aignalgmmlmnmofabamcdngdopabgkaa"
-                  target="_blank" rel="noopener" class="btn-card-primary">
-                  <span>Chrome Web Store ↗</span>
-                </a>
-                <a href="https://github.com/RadTome/QuickSnipe-support" target="_blank" rel="noopener"
-                  class="btn-card-secondary" title="View QuickSnipe Support Repository">
-                  <span>GitHub Support</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- OrgSets.com -->
-          <article class="project-card" data-category="saas">
-            <div class="card-media-wrapper">
-              <img src="assets/images/projects/orgsets.png" alt="OrgSets.com Multi-Tenant SaaS Platform"
-                class="card-img" loading="lazy" />
-              <span class="card-status-badge">PRODUCTION SAAS</span>
-            </div>
-            <div class="card-body">
-              <div class="card-header-row">
-                <h3 class="project-title">OrgSets.com</h3>
-                <span class="project-version">v1.0.0</span>
-              </div>
-              <div class="project-tagline">Professional Hierarchical Multi-Tenant Platform</div>
-              <p class="project-desc">
-                Full-stack multi-tenant platform bridging community organizations and enterprise software. Features
-                hierarchical headquarters/chapters trees, democratic elections, compliance vaults, pulse alerts, and
-                automated Stripe Connect ledger auditing.
-              </p>
-              <div class="card-metrics">
-                <div class="metric-item">
-                  <span class="metric-label">Backend</span>
-                  <span class="metric-value">GraalVM Native / Java 21</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Frontend</span>
-                  <span class="metric-value">React 19 + Tailwind v4</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Billing</span>
-                  <span class="metric-value">Stripe Connect Custom</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Hosting</span>
-                  <span class="metric-value">Fly.io + Cloud Services</span>
-                </div>
-              </div>
-              <div class="tags-list">
-                <span class="tech-tag">Java 21</span>
-                <span class="tech-tag">Spring Boot 3.5</span>
-                <span class="tech-tag">GraalVM Native</span>
-                <span class="tech-tag">React 19</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">Stripe Connect</span>
-              </div>
-              <div class="card-actions">
-                <a href="https://orgsets.com" target="_blank" rel="noopener" class="btn-card-primary">
-                  <span>Visit OrgSets.com ↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- MCP Codex -->
-          <article class="project-card" data-category="mcp devtools">
-            <div class="card-media-wrapper">
-              <img src="assets/images/projects/mcp-codex.png" alt="MCP Codex Model Context Protocol Directory"
-                class="card-img" loading="lazy" />
-              <span class="card-status-badge">LIVE DIRECTORY</span>
-            </div>
-            <div class="card-body">
-              <div class="card-header-row">
-                <h3 class="project-title">MCP Codex</h3>
-                <span class="project-version">v2026.1</span>
-              </div>
-              <div class="project-tagline">Definitive Model Context Protocol Directory</div>
-              <p class="project-desc">
-                High-authority developer directory and step-by-step implementation blueprints for the Model Context
-                Protocol (MCP). Guides developers in connecting Claude, OpenAI Codex, and autonomous agents to
-                databases, Stripe, and enterprise APIs.
-              </p>
-              <div class="card-metrics">
-                <div class="metric-item">
-                  <span class="metric-label">Protocol</span>
-                  <span class="metric-value">Model Context Protocol</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Runtime</span>
-                  <span class="metric-value">Cloudflare Pages Edge</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Transport</span>
-                  <span class="metric-value">JSON-RPC 2.0 (stdio/SSE)</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Agents</span>
-                  <span class="metric-value">Claude, Codex, LangChain</span>
-                </div>
-              </div>
-              <div class="tags-list">
-                <span class="tech-tag">Model Context Protocol</span>
-                <span class="tech-tag">LLM Tooling</span>
-                <span class="tech-tag">Claude MCP</span>
-                <span class="tech-tag">Cloudflare Pages</span>
-              </div>
-              <div class="card-actions">
-                <a href="https://mcp-codex.com" target="_blank" rel="noopener" class="btn-card-primary">
-                  <span>Visit MCP-Codex.com ↗</span>
-                </a>
-                <a href="https://github.com/RadTome/mcp-codex-support" target="_blank" rel="noopener"
-                  class="btn-card-secondary" title="View MCP Codex Support Repository">
-                  <span>GitHub Support</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- PrettyPrint -->
-          <article class="project-card" data-category="devtools">
-            <div class="card-media-wrapper">
-              <img src="assets/images/projects/prettyprint.png" alt="PrettyPrint Zero Telemetry JSON and XML Formatter"
-                class="card-img" loading="lazy" />
-              <span class="card-status-badge">LIVE DEVTOOL</span>
-            </div>
-            <div class="card-body">
-              <div class="card-header-row">
-                <h3 class="project-title">PrettyPrint</h3>
-                <span class="project-version">v1.0.0</span>
-              </div>
-              <div class="project-tagline">Zero-Config Local-First Developer Formatter</div>
-              <p class="project-desc">
-                Ultra-fast developer utility for instant formatting and syntax highlighting of complex JSON and nested
-                XML structures. Runs 100% in-browser with zero telemetry, guaranteeing proprietary logs and enterprise
-                data never leave client memory.
-              </p>
-              <div class="card-metrics">
-                <div class="metric-item">
-                  <span class="metric-label">Privacy</span>
-                  <span class="metric-value">100% In-Browser</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Telemetry</span>
-                  <span class="metric-value">0 Bytes Transmitted</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Engine</span>
-                  <span class="metric-value">Recursive AST Tokenizer</span>
-                </div>
-                <div class="metric-item">
-                  <span class="metric-label">Deployment</span>
-                  <span class="metric-value">Cloudflare Pages</span>
-                </div>
-              </div>
-              <div class="tags-list">
-                <span class="tech-tag">Local-First</span>
-                <span class="tech-tag">Zero Telemetry</span>
-                <span class="tech-tag">JSON / XML</span>
-                <span class="tech-tag">Syntax Highlighting</span>
-              </div>
-              <div class="card-actions">
-                <a href="https://prettyprint.radtome.com" target="_blank" rel="noopener" class="btn-card-primary">
-                  <span>Launch PrettyPrint ↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Architectural Codex Section (Deep Backlink Engine) -->
-      <section id="codex" class="codex-section" aria-labelledby="codex-title">
+      <!-- Section 02: RadTome Browser Arcade -->
+      <section id="arcade" class="section-band section-alt" aria-labelledby="arcade-title">
         <div class="container">
-          <div class="section-header">
-            <div class="section-tag">cat /codex/engineering_dispatches.txt</div>
-            <h2 id="codex-title" class="section-title">ARCHITECTURAL CODEX &amp; DISPATCHES</h2>
-            <p class="section-sub">
-              Deep technical benchmarks, architectural patterns, and production retrospectives authored by RadTome
-              engineering. Published on <a href="https://radtome.com/articles"
-                style="color:var(--primary-amber);text-decoration:underline;" target="_blank"
-                rel="noopener">radtome.com/articles</a>.
-            </p>
-            <div class="section-line"></div>
-          </div>
-
-          <div class="articles-grid">
-            <!-- Article 1 -->
-            <a href="https://radtome.com/articles/graalvm-spring-boot-3-native" target="_blank" rel="noopener"
-              class="article-card">
-              <div class="article-meta">
-                <span class="article-category">BACKEND &amp; GRAALVM</span>
-                <span class="article-read-time">9 min read</span>
-              </div>
-              <h3 class="article-title">High-Throughput Microservices: Java 21 &amp; Spring Boot 3.5 GraalVM Native
-                Images</h3>
-              <p class="article-summary">
-                How Ahead-of-Time (AOT) compilation slashes container memory below 40MB and achieves 15ms cold starts
-                across cloud deployments.
+          <div class="section-head-row">
+            <div class="section-header">
+              <div class="section-tag"><span>02</span> ./arcade --cabinets=5 --audio=procedural</div>
+              <h2 id="arcade-title" class="section-title">Zero-Asset Browser Arcade</h2>
+              <p class="section-sub">
+                Five playable HTML5 Canvas cabinets running on <a href="https://radtome.com/game" target="_blank"
+                  rel="noopener" class="inline-link">radtome.com/game</a>. Every sprite, texture, and soundtrack is
+                synthesized at runtime via the Web Audio API with zero external audio or image assets.
               </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
-            </a>
-
-            <!-- Article 2 -->
-            <a href="https://radtome.com/articles/manifest-v3-chrome-extension-architecture" target="_blank"
-              rel="noopener" class="article-card">
-              <div class="article-meta">
-                <span class="article-category">BROWSER EXTENSIONS</span>
-                <span class="article-read-time">11 min read</span>
-              </div>
-              <h3 class="article-title">Building Chrome Extensions Under Manifest V3: Service Workers &amp; SidePanel
-                API</h3>
-              <p class="article-summary">
-                Architecting resilient e-commerce browser tools with ephemeral service workers, chrome.storage.session,
-                and multi-LLM fallback routing.
-              </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
-            </a>
-
-            <!-- Article 3 -->
-            <a href="https://radtome.com/articles/model-context-protocol-enterprise-guide" target="_blank"
-              rel="noopener" class="article-card">
-              <div class="article-meta">
-                <span class="article-category">AI &amp; PROTOCOLS</span>
-                <span class="article-read-time">12 min read</span>
-              </div>
-              <h3 class="article-title">Model Context Protocol (MCP) in Production: Bridging Autonomous Agents to
-                Enterprise APIs</h3>
-              <p class="article-summary">
-                A breakdown of JSON-RPC 2.0 message structures, stdio vs. SSE transports, security sandboxing, and
-                enterprise tool registration.
-              </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
-            </a>
-
-            <!-- Article 4 -->
-            <a href="https://radtome.com/articles/local-first-data-processing-prettyprint" target="_blank"
-              rel="noopener" class="article-card">
-              <div class="article-meta">
-                <span class="article-category">LOCAL-FIRST DEVTOOLS</span>
-                <span class="article-read-time">8 min read</span>
-              </div>
-              <h3 class="article-title">Local-First Engineering: Why In-Browser JSON and Recursive XML Formatting
-                Matters</h3>
-              <p class="article-summary">
-                Eliminating enterprise compliance and privacy risks by processing sensitive payloads client-side with
-                zero telemetry.
-              </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
-            </a>
-
-            <!-- Article 5 -->
-            <a href="https://radtome.com/articles/multi-tenant-saas-hierarchical-nodes" target="_blank" rel="noopener"
-              class="article-card">
-              <div class="article-meta">
-                <span class="article-category">SAAS SYSTEMS</span>
-                <span class="article-read-time">10 min read</span>
-              </div>
-              <h3 class="article-title">Multi-Tenant SaaS Architecture: Designing Hierarchical Node Trees in MongoDB
-                &amp; Redis</h3>
-              <p class="article-summary">
-                Structuring organizations with nested regional chapters, delegated permissions, and O(1) Materialized
-                Path indexing.
-              </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
-            </a>
-
-            <!-- Article 6 -->
-            <a href="https://radtome.com/articles/stripe-connect-automated-ledger-splitting" target="_blank"
-              rel="noopener" class="article-card">
-              <div class="article-meta">
-                <span class="article-category">FINTECH &amp; BILLING</span>
-                <span class="article-read-time">10 min read</span>
-              </div>
-              <h3 class="article-title">Building Automated Fee-Splitting &amp; Compliance Ledgers with Stripe Connect
-              </h3>
-              <p class="article-summary">
-                Architecture for programmatic dues splitting across multi-tier organizations with immutable double-entry
-                ledger bookkeeping.
-              </p>
-              <span class="article-link-anchor">Read Blueprint on radtome.com &rarr;</span>
+            </div>
+            <a href="https://radtome.com/game" target="_blank" rel="noopener" class="btn-outline shrink-0">
+              <span>Launch Arcade ↗</span>
             </a>
           </div>
-        </div>
-      </section>
 
-      <!-- Philosophy & Etymology Section -->
-      <section id="etymology" class="lore-section" aria-labelledby="etymology-title">
-        <div class="container">
-          <div class="lore-box">
-            <h2 id="etymology-title" class="lore-title">// ETYMOLOGY: "IS IT A BOOK OR AN OPINION?"</h2>
-            <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.7;">
-              <strong>RadTome</strong> exists at the intersection of a <strong>Rad Tome</strong> (a definitive manual of
-              power) and software that is simply <strong>Rad To Me</strong> (highly opinionated, quality-driven code).
-            </p>
-
-            <div class="etymology-grid">
-              <div class="etym-item">
-                <div class="etym-word">Rad</div>
-                <div class="etym-def">From <em>Radical</em>. Bold. Unconventional. Unapologetic. High performance
-                  without compromise.</div>
+          <div class="arcade-table" role="list" aria-label="Arcade cabinets">
+            <div class="arcade-row" role="listitem">
+              <span class="arcade-num tabular-nums">CAB_01</span>
+              <div class="arcade-main">
+                <h3 class="arcade-name">Deadhead Ants</h3>
+                <p class="arcade-desc">
+                  Multi-agent swarm simulation with pheromone stigmergy, two-layer surface/nest excavation, and six
+                  procedural Grateful Dead Web Audio jams (Mutron III auto-wah lead, tube bass, B3 pad, drums).
+                </p>
               </div>
-              <div class="etym-item">
-                <div class="etym-word">Tome</div>
-                <div class="etym-def">A large, weighty, scholarly volume. Deep technical knowledge made permanent.</div>
-              </div>
-              <div class="etym-item">
-                <div class="etym-word">Rad To Me</div>
-                <div class="etym-def">Built for the developers who value precision over polish, and raw utility over
-                  vanity metrics.</div>
-              </div>
+              <span class="arcade-spec">Stigmergy · 2-Layer Grid</span>
             </div>
 
-            <div class="quote-callout">
-              "We build the 'boring' stuff—security, multi-tenancy, compliance, and edge infrastructure—so you can ship
-              the 'rad' stuff. We think you're gonna like it here."
+            <div class="arcade-row" role="listitem">
+              <span class="arcade-num tabular-nums">CAB_02</span>
+              <div class="arcade-main">
+                <h3 class="arcade-name">Catapult Chaos 3D</h3>
+                <p class="arcade-desc">
+                  Pinhole-perspective 3D projectile physics on HTML5 Canvas projecting spatial coordinates into depth
+                  space with dynamically scaled geometry, synthesized SFX, and procedural soundtrack.
+                </p>
+              </div>
+              <span class="arcade-spec">Pinhole 3D · Projectile</span>
+            </div>
+
+            <div class="arcade-row" role="listitem">
+              <span class="arcade-num tabular-nums">CAB_03</span>
+              <div class="arcade-main">
+                <h3 class="arcade-name">Neon Survivor</h3>
+                <p class="arcade-desc">
+                  Endless twin-stick bullet-heaven arena survival. Auto-firing pulse gatling, scattergun, and orbiting
+                  blades, dash invincibility, XP upgrade drafts, combo multipliers, and CRUSHER mini-bosses.
+                </p>
+              </div>
+              <span class="arcade-spec">Bullet-Heaven · XP Drafts</span>
+            </div>
+
+            <div class="arcade-row" role="listitem">
+              <span class="arcade-num tabular-nums">CAB_04</span>
+              <div class="arcade-main">
+                <h3 class="arcade-name">Doom Runner</h3>
+                <p class="arcade-desc">
+                  2.5D DDA raycaster rendering into a 32-bit framebuffer with ray-plane floors/ceilings, procedural
+                  64×64 textures, z-buffered billboard sprites, and a drop-D heavy metal Web Audio scheduler.
+                </p>
+              </div>
+              <span class="arcade-spec">DDA Raycaster · Metal DSP</span>
+            </div>
+
+            <div class="arcade-row" role="listitem">
+              <span class="arcade-num tabular-nums">CAB_05</span>
+              <div class="arcade-main">
+                <h3 class="arcade-name">Beat Block</h3>
+                <p class="arcade-desc">
+                  Rhythm-synced falling block puzzler locked directly to the <code>AudioContext</code> master clock.
+                  Features millisecond timing windows (<code>PERFECT &lt;= 50ms</code>) and a 6-stem dynamic synthwave
+                  soundtrack driven by the Groove meter.
+                </p>
+              </div>
+              <span class="arcade-spec">AudioContext · 6 Stems</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Ecosystem Backlink Hub -->
-      <section id="backlinks" class="backlink-hub" aria-labelledby="hub-title">
+      <!-- Section 03: Architectural Codex (All 11 Articles) -->
+      <section id="codex" class="section-band" aria-labelledby="codex-title">
         <div class="container">
-          <div class="section-header">
-            <div class="section-tag">netstat --listening --established-links</div>
-            <h2 id="hub-title" class="section-title">ECOSYSTEM NETWORK &amp; DIRECTORIES</h2>
-            <p class="section-sub">
-              Direct links across the RadTome software forge, live production platforms, and open-source infrastructure.
-            </p>
-            <div class="section-line"></div>
+          <div class="section-head-row">
+            <div class="section-header">
+              <div class="section-tag"><span>03</span> cat /codex/dispatches.index</div>
+              <h2 id="codex-title" class="section-title">Architectural Codex &amp; Dispatches</h2>
+              <p class="section-sub">
+                All <span id="codex-count" class="tabular-nums">11</span> verified engineering blueprints and
+                production benchmarks published at <a href="https://radtome.com/articles" target="_blank"
+                  rel="noopener" class="inline-link">radtome.com/articles</a>.
+              </p>
+            </div>
+
+            <div class="filter-toolbar" role="group" aria-label="Filter articles by topic">
+              <button type="button" class="filter-btn active" data-codex-filter="all" aria-pressed="true">All [11]</button>
+              <button type="button" class="filter-btn" data-codex-filter="backend" aria-pressed="false">Database &amp; Backend</button>
+              <button type="button" class="filter-btn" data-codex-filter="ai-ext" aria-pressed="false">AI &amp; Extensions</button>
+              <button type="button" class="filter-btn" data-codex-filter="edge-ops" aria-pressed="false">Edge &amp; DevOps</button>
+              <button type="button" class="filter-btn" data-codex-filter="saas-fintech" aria-pressed="false">SaaS &amp; Fintech</button>
+            </div>
           </div>
 
-          <div class="hub-grid">
-            <a href="https://radtome.com" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">radtome.com ↗</div>
-              <div class="hub-desc">Official parent forge, architectural codex, engineering articles, and live
-                telemetry.</div>
-            </a>
-            <a href="https://radtome.com/about" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">radtome.com/about ↗</div>
-              <div class="hub-desc">Editorial leadership, systems architecture philosophy, and verified E-E-A-T
-                background.</div>
-            </a>
-            <a href="https://orgsets.com" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">orgsets.com ↗</div>
-              <div class="hub-desc">Hierarchical multi-tenant platform for organizations, voting governance, and Stripe
-                Connect.</div>
-            </a>
-            <a href="https://mcp-codex.com" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">mcp-codex.com ↗</div>
-              <div class="hub-desc">The definitive Model Context Protocol (MCP) server directory and integration guides.
+          <ol class="codex-list">
+            <li class="codex-item" data-codex-cat="backend edge-ops">
+              <a href="https://radtome.com/articles/postgres-migration-lock-safety-locklint" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">01</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Database &amp; CI/CD</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-12-25</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>10 min read</span>
+                  </div>
+                  <h3 class="codex-title">Zero-Downtime Postgres Migrations: Catching ACCESS EXCLUSIVE Locks with LockLint</h3>
+                  <p class="codex-summary">
+                    Lock-aware static analysis across 34 rules for Postgres 9–18, automated expand/backfill/contract
+                    SQL rewrites, and zero-dependency Node 24 GitHub Marketplace Action with SARIF.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="backend">
+              <a href="https://radtome.com/articles/graalvm-spring-boot-4-native" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">02</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Backend &amp; GraalVM</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-08-28</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>9 min read</span>
+                  </div>
+                  <h3 class="codex-title">High-Throughput Microservices: Java 25 &amp; Spring Boot 4 GraalVM Native Images</h3>
+                  <p class="codex-summary">
+                    AOT compilation lifecycle, RuntimeHintsRegistrar reachability metadata, and OrgSets-API benchmarks
+                    (18ms startup, 36MB idle RSS, 68MB distroless container).
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="ai-ext">
+              <a href="https://radtome.com/articles/chrome-extension-manifest-v3-guide" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">03</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Browser Extensions</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-08-30</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>11 min read</span>
+                  </div>
+                  <h3 class="codex-title">Architecting Modern Chrome Extensions in Manifest V3: SidePanels &amp; Multi-LLM Routing</h3>
+                  <p class="codex-summary">
+                    Ephemeral service workers, chrome.storage.session persistence, multi-provider LLM fallback routing,
+                    and QuickSnipe v1.4.0's WebRTC/Cloudflare mobile QR Vision sync.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="ai-ext">
+              <a href="https://radtome.com/articles/model-context-protocol-enterprise-guide" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">04</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">AI &amp; Protocols</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-02</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>12 min read</span>
+                  </div>
+                  <h3 class="codex-title">Model Context Protocol (MCP) in Production: Bridging Autonomous Agents to Enterprise APIs</h3>
+                  <p class="codex-summary">
+                    JSON-RPC 2.0 over stdio and SSE, tool registration schemas, least-privilege sandboxing, and
+                    defensive validation patterns behind MCP Codex.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="saas-fintech backend">
+              <a href="https://radtome.com/articles/multi-tenant-saas-hierarchical-nodes" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">05</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">SaaS Systems</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-03</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>10 min read</span>
+                  </div>
+                  <h3 class="codex-title">Multi-Tenant SaaS Architecture: Designing Hierarchical Node Trees in MongoDB &amp; Redis</h3>
+                  <p class="codex-summary">
+                    Modeling nested headquarters/chapter trees in OrgSets using the Materialized Path pattern, prefix
+                    index scans, and Redis pub/sub permission invalidation.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="saas-fintech">
+              <a href="https://radtome.com/articles/stripe-connect-automated-ledger-splitting" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">06</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Fintech &amp; Billing</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-04</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>10 min read</span>
+                  </div>
+                  <h3 class="codex-title">Building Automated Fee-Splitting &amp; Compliance Ledgers with Stripe Connect</h3>
+                  <p class="codex-summary">
+                    Destination charges with transfer groups for multi-tier dues distribution, immutable double-entry
+                    ledgering, and unique-index webhook idempotency.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="edge-ops">
+              <a href="https://radtome.com/articles/local-first-data-processing-prettyprint" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">07</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Local-First DevTools</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-01</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>8 min read</span>
+                  </div>
+                  <h3 class="codex-title">Local-First Engineering: Why In-Browser JSON and Recursive XML Formatting Matters</h3>
+                  <p class="codex-summary">
+                    Why sensitive enterprise payloads belong client-side, plus PrettyPrint's recursive XML tokenizer and
+                    lightweight dependency-free syntax highlighting.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="edge-ops">
+              <a href="https://radtome.com/articles/react-19-cloudflare-edge-performance" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">08</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Edge Architecture</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-03</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>7 min read</span>
+                  </div>
+                  <h3 class="codex-title">Building Ultra-Fast Edge Web Apps with React 19, Vite, and Cloudflare Pages</h3>
+                  <p class="codex-summary">
+                    Static route prerendering via headless Puppeteer, content-hashed assets, immutable cache headers,
+                    and global CDN edge delivery under 15ms.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="ai-ext">
+              <a href="https://radtome.com/articles/securing-manifest-v3-browser-extensions" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">09</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">Security</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-04</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>9 min read</span>
+                  </div>
+                  <h3 class="codex-title">Securing Browser Extensions: Content Security Policy &amp; Isolation in Manifest V3</h3>
+                  <p class="codex-summary">
+                    Eliminating remote code execution risks, locking down connect-src allowlists, and passing automated
+                    Chrome Web Store supply-chain audits.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="edge-ops">
+              <a href="https://radtome.com/articles/modern-cicd-github-actions-cloudflare" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">10</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">DevOps &amp; CI/CD</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-05</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>8 min read</span>
+                  </div>
+                  <h3 class="codex-title">Modernizing CI/CD: Automated Cloudflare Deployment Pipelines with GitHub Actions v7</h3>
+                  <p class="codex-summary">
+                    Upgrading to actions/checkout@v7 and actions/setup-java@v6 with scoped permissions, secure tokens,
+                    and atomic zero-downtime edge rollbacks.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+
+            <li class="codex-item" data-codex-cat="saas-fintech edge-ops">
+              <a href="https://radtome.com/articles/privacy-preserving-developer-tools" target="_blank"
+                rel="noopener" class="codex-link">
+                <span class="codex-num tabular-nums">11</span>
+                <div class="codex-content">
+                  <div class="codex-meta">
+                    <span class="codex-cat">System Architecture</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span class="tabular-nums">2026-09-05</span>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <span>7 min read</span>
+                  </div>
+                  <h3 class="codex-title">Zero-Telemetry Developer Utilities: The Architecture of Pure Client-Side Web Tools</h3>
+                  <p class="codex-summary">
+                    The SaaS Factory thesis: why running tools 100% client-side cuts server compute costs to zero while
+                    guaranteeing uptime and enterprise privacy.
+                  </p>
+                </div>
+                <span class="codex-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Section 04 & 05: Asymmetric About / Leadership + Ecosystem Network -->
+      <section id="about" class="section-band section-alt" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about-eco-grid">
+            <!-- Left: Philosophy & Editorial Leadership -->
+            <div class="about-col">
+              <div class="section-header">
+                <div class="section-tag"><span>04</span> cat about_radtome.txt</div>
+                <h2 id="about-title" class="section-title">Philosophy &amp; Leadership</h2>
               </div>
-            </a>
-            <a href="https://prettyprint.radtome.com" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">prettyprint.radtome.com ↗</div>
-              <div class="hub-desc">Zero-telemetry client-side JSON and recursive XML developer formatting tool.</div>
-            </a>
-            <a href="https://github.com/RadTome" target="_blank" rel="noopener" class="hub-card">
-              <div class="hub-domain">github.com/RadTome ↗</div>
-              <div class="hub-desc">RadTome GitHub organization housing production support repos and open-source
-                blueprints.</div>
-            </a>
+
+              <div class="etymology-block">
+                <p class="etym-intro">
+                  <strong>RadTome</strong> sits between a <em>Rad Tome</em> (a definitive manual of power) and software
+                  that is simply <em>Rad To Me</em>—opinionated, reliable engineering built for developers who value
+                  precision over polish.
+                </p>
+                <dl class="etym-rows">
+                  <div class="etym-row">
+                    <dt>Rad</dt>
+                    <dd>From <em>Radical</em>. Bold, high-performance engineering without unnecessary bloat.</dd>
+                  </div>
+                  <div class="etym-row">
+                    <dt>Tome</dt>
+                    <dd>A weighty, scholarly volume. Deep technical knowledge made permanent.</dd>
+                  </div>
+                  <div class="etym-row">
+                    <dt>Rad To Me</dt>
+                    <dd>High-utility, low-maintenance software that continues working cleanly for years.</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="founder-card">
+                <div class="founder-monogram" aria-hidden="true">RT</div>
+                <div class="founder-body">
+                  <div class="founder-head">
+                    <h3 class="founder-name">Rad Tome</h3>
+                    <span class="founder-badge">Founder &amp; Lead Architect</span>
+                  </div>
+                  <p class="founder-desc">
+                    Principal systems architect with over a decade across distributed cloud backends, GraalVM AOT
+                    compilation, Postgres safety tooling, and local-first browser apps. Every benchmark and code
+                    blueprint on RadTome is verified against live production workloads.
+                  </p>
+                  <div class="founder-links">
+                    <a href="https://github.com/RadTome" target="_blank" rel="noopener" class="inline-link">GitHub: @RadTome ↗</a>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <a href="mailto:contact@radtome.com" class="inline-link">contact@radtome.com</a>
+                    <span class="codex-dot" aria-hidden="true">·</span>
+                    <a href="https://radtome.com/about" target="_blank" rel="noopener" class="inline-link">Full Bio &amp; FAQ ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Ecosystem Network Directory -->
+            <div id="ecosystem" class="eco-col">
+              <div class="section-header">
+                <div class="section-tag"><span>05</span> netstat --listening</div>
+                <h2 class="section-title">Ecosystem Directory</h2>
+              </div>
+
+              <div class="eco-list" role="list" aria-label="RadTome ecosystem links">
+                <a href="https://radtome.com" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.com</span>
+                  <span class="eco-desc">Official parent forge &amp; portfolio</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://radtome.com/articles" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.com/articles</span>
+                  <span class="eco-desc">11 engineering blueprints &amp; benchmarks</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://radtome.com/game" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.com/game</span>
+                  <span class="eco-desc">5-cabinet zero-asset Web Audio arcade</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://radtome.com/about" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.com/about</span>
+                  <span class="eco-desc">Mission, founder profile &amp; FAQ</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://radtome.com/contact" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.com/contact</span>
+                  <span class="eco-desc">Engineering inquiries &amp; support</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://radtome.github.io/LockLint/analyzer" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">radtome.github.io/LockLint/analyzer</span>
+                  <span class="eco-desc">Client-side Postgres migration playground</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://orgsets.com" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">orgsets.com</span>
+                  <span class="eco-desc">Hierarchical multi-tenant SaaS</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://mcp-codex.com" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">mcp-codex.com</span>
+                  <span class="eco-desc">Model Context Protocol server directory</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://prettyprint.radtome.com" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">prettyprint.radtome.com</span>
+                  <span class="eco-desc">Zero-telemetry JSON/XML formatter</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/RadTome" target="_blank" rel="noopener" class="eco-row" role="listitem">
+                  <span class="eco-domain">github.com/RadTome</span>
+                  <span class="eco-desc">Open-source repos &amp; support trackers</span>
+                  <span class="eco-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="llms.txt" class="eco-row" role="listitem">
+                  <span class="eco-domain">/llms.txt</span>
+                  <span class="eco-desc">Machine-readable index for AI agents</span>
+                  <span class="eco-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Site Footer -->
+    <!-- Footer -->
     <footer class="site-footer" role="contentinfo">
       <div class="container footer-inner">
         <div class="footer-top">
-          <div style="display:flex; align-items:center; gap:0.75rem;">
-            <span style="color:var(--primary-amber); font-weight:700;">RadTome Organization</span>
-            <span style="color:var(--border-subtle);">|</span>
-            <span style="color:var(--text-muted); font-size:0.75rem;">Memphis, TN &#128736;&#65039;</span>
+          <div class="footer-brand">
+            <span class="footer-org">RadTome Organization</span>
+            <span class="footer-sep" aria-hidden="true">/</span>
+            <span class="footer-loc">Memphis, TN</span>
           </div>
           <ul class="footer-links">
-            <li><a href="https://radtome.com">radtome.com</a></li>
-            <li><a href="https://radtome.com/about">About</a></li>
-            <li><a href="https://radtome.com/articles">Articles</a></li>
-            <li><a href="https://github.com/RadTome">GitHub</a></li>
-            <li><a href="https://radtome.github.io/">GitHub Pages</a></li>
+            <li><a href="https://radtome.com" target="_blank" rel="noopener">radtome.com</a></li>
+            <li><a href="https://radtome.com/about" target="_blank" rel="noopener">About</a></li>
+            <li><a href="https://radtome.com/articles" target="_blank" rel="noopener">Articles</a></li>
+            <li><a href="https://radtome.com/game" target="_blank" rel="noopener">Arcade</a></li>
+            <li><a href="https://radtome.com/contact" target="_blank" rel="noopener">Contact</a></li>
+            <li><a href="https://github.com/RadTome" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="llms.txt">llms.txt</a></li>
           </ul>
         </div>
         <div class="footer-bottom">
-          <div>
-            &copy; 2026 RadTome. All systems operational. Built for engineers who value precision over polish.
-          </div>
-          <div style="font-size:0.75rem; color:var(--text-muted);">
-            Architectural leadership verified by Lead Systems Architect <strong>Rad Tome</strong>.
-          </div>
+          <div>&copy; 2026 RadTome. All systems operational.</div>
+          <div>Architectural leadership by <strong>Rad Tome</strong> · <a href="mailto:contact@radtome.com" class="footer-mail">contact@radtome.com</a></div>
         </div>
       </div>
     </footer>
   </div>
 
-  <!-- Scripts -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>
